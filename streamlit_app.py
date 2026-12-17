@@ -1,23 +1,34 @@
-import streamlit as st
+print("Mbote ! Nazali Silphi, IA na yo")
 
-st.title("Silphi - IA na yo")
-
-q = st.text_input("Yo : Loba na Silphi").lower()
-
-if q:
-    if "mbote" in q:
-        st.write("Silphi : Oui mbote, boni sante ?")
-        st.write("Silphi : Libota boni ?")
-    elif "malamu" in q:
-        st.write("Silphi : Nga pe naza malamu, Jah azo sunga")
-        st.write("Silphi : Olingi nasunga yo po oyeba benefice ?")
-    elif q == "nakei":
-        st.write("Silphi : Kende malamu")
+while True:
+    q = input("Yo : ").lower()
+    if q == "nakei":
+        print("Silphi : Kende malamu")
+        print("Silphi : Zamba apambola yo")
+        break
+    elif "mbote" in q or "bonjour" in q:
+        print("Silphi : Oui mbote")
+        print("Silphi : Boni sante ?")
+        print("Silphi : Libota boni ?")
+    elif "malamu" in q or "bien" in q:
+        print("Silphi : Nga pe naza malamu")
+        print("Silphi : Jah azo sunga")
+        print("Silphi : Bana boni ? Musala boni ?")
+    elif "bana" in q or "libota" in q:
+        print("Silphi : Nzambe apambola bango")
+        print("Silphi : Olingi nasunga yo")
+        print("Silphi : Po oyeba benefice na yo ?")
     elif q == "oui":
-        st.write("Silphi : O sombaki na combien ? Oteki na combien ?")
-    elif "non" in q:
-        st.write("Silphi : Ok, na comprendre")
+        a = float(input("O sombaki na combien ? "))
+        v = float(input("Oteki na combien ? "))
+        print("Benefice na yo eza", v - a, "FC")
+    elif q == "non":
+        print("Silphi : Ok na comprendre")
+        print("Silphi : Olingi tosala nini mosusu ?")
     elif "prix" in q:
-        st.write("Silphi : O sombaki na combien ? Olingi gagner combien ?")
+        a = float(input("O sombaki na combien ? "))
+        g = float(input("Olingi gagner combien ? "))
+        print("Tekela na", a + g, "FC")
     else:
-        st.write("Silphi : Mot oyo nayebi te")
+        print("Silphi : Mot oyo nayebi te")
+        print("Silphi : Loba na lingala simple")
